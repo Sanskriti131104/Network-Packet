@@ -1,0 +1,57 @@
+{
+    "timestamp": "2025-06-09 15:52:03 IST",
+    "total_packets": 98,
+    "traffic_summary": {
+        "TCP": 0.178992
+    },
+    "packet_size_stats": {
+        "mean": 228.30612244897958,
+        "max": 2974.0,
+        "min": 54.0,
+        "std": 425.43819926175775
+    },
+    "history": [
+        {
+            "TCP": 0.15152
+        },
+        {
+            "TCP": 0.154816
+        },
+        {
+            "TCP": 0.159528
+        },
+        {
+            "TCP": 0.162904
+        },
+        {
+            "TCP": 0.163336
+        },
+        {
+            "TCP": 0.164976
+        },
+        {
+            "TCP": 0.174568
+        },
+        {
+            "TCP": 0.17596
+        },
+        {
+            "TCP": 0.176424
+        },
+        {
+            "TCP": 0.176856
+        }
+    ],
+    "top_domains": {
+        "TCP": {
+            "ip-api.com": 5
+        }
+    },
+    "top_data_transferred": {
+        "TCP": {
+            "URL: http://ip-api.com/json/20.189.173.11": 3,
+            "Content-Type: application/json; charset=utf-8": 3,
+            "URL: http://ip-api.com/json/208.95.112.1": 2
+        }
+    }
+}
